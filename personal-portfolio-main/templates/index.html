@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sahil Wakodikar | Python Developer Portfolio</title>
+
+    <meta name="description"
+    content="Portfolio of an IoT engineering student interested in Python, Java and Web Development.">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h2>My Portfolio</h2>
+       <nav>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#projects">Projects</a>
+    <a href="#certifications">Certifications</a>
+    <a href="#contact">Contact</a>
+</nav>
+    </header>
+
+    <section id="home">
+        <h1>Hello, I'm Sahil!</h1>
+        <h2>Engineering Student | Python Developer</h2>
+        <p>Welcome to my personal portfolio website.</p>
+        <button onclick="showMessage()">Know More</button>
+    </section>
+       
+<section id="about">
+    <h2>About Me</h2>
+
+    <p>
+        I am a Computer Science and Engineering (IoT) student with a strong interest in software development and technology. I enjoy programming and have knowledge of Python, Java, and Web Development. I am passionate about learning new technologies, improving my technical skills, and building creative projects through practical experience.
+    </p>
+
+    <h3>Career Objective</h3>
+
+    <p>
+        My goal is to build a career in software development
+        and improve my programming skills through practical
+        experience. I am looking for opportunities where
+        I can learn, contribute, and grow as a Python Developer.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+
+    <div class="skills-container">
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">JavaScript</div>
+        <div class="skill">Flask</div>
+        <div class="skill">SQL</div>
+    </div>
+</section>
+
+<section id="education">
+    <h2>My Education</h2>
+    <p>Bachelor of Engineering</p>
+    <p>Computer Science and Engineering - IoT</p>
+    <p>Currently Pursuing</p>
+</section>
+
+        <section id="certifications">
+    <h2>My Certifications</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Python Development Internship</h3>
+            <p>InternPe</p>
+            <p>Practical experience in Python programming
+            and project development.</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Java Development Certificate</h3>
+            <p>CodSoft</p>
+            <p>Hands-on learning and practical experience
+            in Java programming.</p>
+        </div>
+
+    </div>
+</section>
+
+   <section id="projects">
+    <h2>My Projects</h2>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Digital Clock</h3>
+            <p>
+                A digital clock developed using Python.
+                It displays the current time in a simple
+                and attractive interface.
+            </p>
+            <p><strong>Technology:</strong> Python, Tkinter</p>
+        </div>
+
+        <div class="project-card">
+            <h3>Tic Tac Toe Game</h3>
+            <p>
+                A two-player Tic Tac Toe game developed
+                using Python with an interactive graphical
+                interface.
+            </p>
+            <p><strong>Technology:</strong> Python, Tkinter</p>
+        </div>
+
+    </div>
+</section>
+    <section id="contact">
+    <h2>Contact Me</h2>
+
+    <p>Email: wakodikarsahil24@gmail.com</p>
+
+    <p>
+        <a href="https://www.linkedin.com/in/sahil-wakodikar-71ba0a325?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+           target="_blank"
+           class="social-link">
+           Visit My LinkedIn Profile
+        </a>
+    </p>
+
+    <form onsubmit="sendMessage(event)" class="contact-form">
+
+        <input type="text" id="name"
+               placeholder="Enter your name" required>
+
+        <input type="email" id="email"
+               placeholder="Enter your email" required>
+
+        <textarea id="message"
+                  placeholder="Write your message"
+                  required></textarea>
+
+        <button type="submit">Send Message</button>
+
+    </form>
+</section>
+<footer>
+    <p>© 2026 Sahil Wakodikar. All Rights Reserved.</p>
+    <p>Designed and Developed by Sahil</p>
+</footer>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
